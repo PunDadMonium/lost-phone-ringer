@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost Phone Ringer - Privacy Policy</title>
+<style>
+  :root { --fg:#1b1f24; --muted:#5b6470; --bg:#ffffff; --card:#f5f7fa; --line:#e2e6eb; --accent:#c62828; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e8eaed; --muted:#a0a8b3; --bg:#121417; --card:#1c1f24; --line:#2c3038; --accent:#ef5350; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.8rem; line-height:1.2; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; }
+  p, li { margin:0 0 10px; }
+  ul { padding-left:20px; }
+  .muted { color:var(--muted); }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:20px 0; }
+  .box strong { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:8px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  a { color:var(--accent); }
+  footer { margin-top:40px; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Lost Phone Ringer &middot; Effective date: December 14, 2026</p>
+  <p>Lost Phone Ringer is published by an independent developer under the developer name "Lost Phone Ringer" ("we"). This policy explains what the app does with
+  your information. It covers Lost Phone Ringer as distributed on Google Play (package com.lostphoneringer.app).
+  Privacy questions: see Contact below.</p>
+
+  <div class="box">
+    <p><strong>The short version:</strong> Lost Phone Ringer does not collect, sell or share any of your data.
+    It has no accounts, no ads, no analytics and no servers. Everything it does with your messages and history
+    happens on your phone. The only purchase, the one-time unlock, is processed by Google Play.</p>
+  </div>
+
+  <h2>What the app does</h2>
+  <p>You pick a secret code. When someone sends that code to your phone as a message on its own, the phone rings
+  loudly, even if it is on silent, until you stop it (or for up to 2 minutes).</p>
+
+  <h2>Message notifications</h2>
+  <ul>
+    <li>To see your code, the app uses Android's notification access. It looks only at new message notifications
+      (texts, RCS, and chat apps such as WhatsApp).</li>
+    <li>Each message is checked in the phone's memory, only to see whether it is exactly your code.</li>
+    <li>Message text is <strong>never stored, shown, logged or sent anywhere</strong>.</li>
+    <li>For a message without the code, the app keeps only the time of the last message it checked and whether it
+      had the code. It does not keep who sent it or what it said.</li>
+    <li>Android shows a general warning that the app "can read all notifications". The app ignores everything except
+      new message notifications.</li>
+  </ul>
+
+  <h2>"Who rang it" history</h2>
+  <ul>
+    <li>When a message with your code rings the phone, the app saves the sender's name or number, how they rang it,
+      the time and how many times. This lets you see who rang it and block them.</li>
+    <li>The list holds up to 50 people. The oldest drop off when it is full.</li>
+    <li>Recent activity keeps the last 30 events (time, last 4 digits of the number or "chat", and whether it rang,
+      was blocked or was ignored because it had just rung). Messages from blocked senders and messages that arrive
+      during the short pause after a ring are recorded there too.</li>
+    <li>The block list keeps the name or number of each person you block until you tap Allow.</li>
+    <li>This history stays on your phone. It is not backed up to the cloud and is never sent anywhere.</li>
+    <li>To clear it, tap <strong>Clear history</strong> in Who can ring it or Recent activity. This removes the
+      who-rang list and Recent activity; blocked people stay blocked until you tap Allow. To remove everything,
+      open Android Settings &gt; Apps &gt; Lost Phone Ringer &gt; Storage &gt; Clear storage, or uninstall the app.</li>
+  </ul>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>No accounts or sign-in.</li>
+    <li>No ads, no analytics, no tracking, no crash-reporting service.</li>
+    <li>No location, microphone, camera photos, contacts or SMS permissions.</li>
+    <li>No servers. We (the developer) never receive any of your data. The app's own code never sends anything over
+      the internet.</li>
+  </ul>
+
+  <h2>Permissions and why</h2>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>Notification access</td><td>To check new message notifications for your code. Only on the device.</td></tr>
+    <tr><td>Notifications</td><td>To show the ringing alert with a Stop button and the "Rung by" note with Block.</td></tr>
+    <tr><td>Foreground service (media playback)</td><td>To keep playing the loud sound until you stop it (it stops by itself after 2 minutes).</td></tr>
+    <tr><td>Full-screen alert</td><td>To show the "Here I am!" stop screen over the lock screen.</td></tr>
+    <tr><td>Change audio settings</td><td>To ring at full volume, then put your volume back.</td></tr>
+    <tr><td>Do Not Disturb access (Android 14 and older, optional)</td><td>Only to let the alarm through "Total silence" while it rings, then set it back.</td></tr>
+    <tr><td>Vibrate, keep awake, exact alarm (Android 12)</td><td>To vibrate, and to start the ring reliably when the phone is asleep.</td></tr>
+    <tr><td>Flashlight</td><td>Flashes while ringing so the phone is easier to spot. No camera images are taken.</td></tr>
+    <tr><td>Google Play billing</td><td>To buy the one-time unlock through Google Play and to check whether you own it.</td></tr>
+    <tr><td>Run at startup</td><td>To set the free-trial reminder again after the phone restarts. Nothing else runs at startup.</td></tr>
+    <tr><td>Internet and network state</td><td>Added by Google Play's billing library, which the app uses for the unlock (see Purchases). The app's own code does not use them.</td></tr>
+  </table>
+  <p class="muted">You can also allow the app to ignore battery optimization, from Android's own settings, so it can ring
+  when it has been closed for a while.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children and collects no personal information from anyone.</p>
+
+  <h2>Purchases</h2>
+  <ul>
+    <li>The app is free for 7 days. After that, a one-time unlock (an in-app purchase) keeps it working.
+      There is no subscription and there are no ads.</li>
+    <li>The purchase is processed by Google Play under Google's terms and
+      <a href="https://policies.google.com/privacy">privacy policy</a>. We do not see your name, email, card
+      details or payment information. Refunds are handled through Google Play.</li>
+    <li>On your phone the app stores only whether it is unlocked (and, while Google Play says a payment is pending,
+      that it is pending), plus the date the free trial started. It does not store an order number or purchase
+      token, and it sends none of this to us.</li>
+    <li>To check the unlock, the app asks Google Play whether your Google account owns it, when the app opens and
+      when Google Play can be reached. "Restore purchase" asks again, for example after you reinstall.</li>
+    <li>The app uses Google Play's billing library for this. Google says this library sends Google information
+      about how its purchase functions are working (such as successes, failures and connection problems) to
+      improve the library. We do not receive this information.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update this page and its effective date. If the app ever starts collecting data,
+  this page will say so first.</p>
+
+  <h2>Contact</h2>
+  <p>Lost Phone Ringer (developer). Privacy questions or requests: email
+  <a href="mailto:axiecapitalmanagement@gmail.com">axiecapitalmanagement@gmail.com</a>.</p>
+
+  <footer class="muted"><a href="index.html">Lost Phone Ringer home</a> &middot; <a href="terms.html">Terms of Service</a></footer>
+</main>
+</body>
+</html>

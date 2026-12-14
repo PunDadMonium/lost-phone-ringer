@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost Phone Ringer - Text a code, your phone rings loud</title>
+<meta name="description" content="Lost your phone on silent? Text it your secret code and it rings out loud. No account, no ads. Free for 7 days, then a one-time unlock.">
+<style>
+  :root { --fg:#1b1f24; --muted:#5b6470; --bg:#ffffff; --card:#f5f7fa; --line:#e2e6eb; --accent:#c62828; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e8eaed; --muted:#a0a8b3; --bg:#121417; --card:#1c1f24; --line:#2c3038; --accent:#ef5350; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:2.1rem; line-height:1.15; margin:0 0 12px; }
+  .lead { font-size:1.15rem; color:var(--muted); margin:0 0 28px; }
+  ol { list-style:none; padding:0; margin:0 0 28px; counter-reset:s; }
+  ol li { counter-increment:s; background:var(--card); border:1px solid var(--line); border-radius:12px;
+          padding:14px 16px 14px 56px; margin:0 0 10px; position:relative; }
+  ol li::before { content:counter(s); position:absolute; left:16px; top:13px; width:28px; height:28px;
+          border-radius:50%; background:var(--accent); color:#fff; font-weight:700; text-align:center; line-height:28px; }
+  .badge { display:inline-block; background:var(--fg); color:var(--bg); text-decoration:none; font-weight:600;
+           padding:12px 20px; border-radius:10px; }
+  ul.facts { padding-left:20px; color:var(--muted); }
+  footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Lost Phone Ringer</h1>
+  <p class="lead">Lost your phone on silent? Text it your secret code and it rings out loud, until you find it.</p>
+
+  <ol>
+    <li>Install the app and pick your secret code.</li>
+    <li>Allow notification access, so the app can spot your code.</li>
+    <li>Phone missing? Text the code from any phone. It rings loud, even on silent.</li>
+  </ol>
+  <p><a class="badge" href="https://play.google.com/store/apps/details?id=com.lostphoneringer.app">Coming soon to Google Play</a></p>
+
+  <ul class="facts">
+    <li>Works with texts, RCS and WhatsApp (message previews on).</li>
+    <li>No account, no ads, no subscription.</li>
+    <li>Messages are checked on your phone only, never saved or sent.</li>
+  </ul>
+
+  <footer>
+    By Lost Phone Ringer &middot; <a href="privacy-policy.html">Privacy policy</a> &middot; <a href="terms.html">Terms</a> &middot; Contact: <a href="mailto:axiecapitalmanagement@gmail.com">axiecapitalmanagement@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
